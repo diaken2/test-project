@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="index.css" />
+    <script defer src="./injectScript.js"></script>
+  </head>
+  <body>
+    <div class="test-task">
+      <div class="courses">
+        <div class="background">
+          <img class="shapes" src="https://c.animaapp.com/mjkvy6b7eE3alM/img/shapes.png" />
+          <img class="dots" src="https://c.animaapp.com/mjkvy6b7eE3alM/img/dots.svg" />
+          <img class="img" src="https://c.animaapp.com/mjkvy6b7eE3alM/img/shapes-1.svg" />
+        </div>
+        
+        <div class="page-title">
+          <div class="enjoy-your-studying">ENJOY YOUR STUDYING!</div>
+          <div class="text-wrapper">Our online courses</div>
+        </div>
+        
+        <div class="nav-search-wrapper">
+          <div class="input-default search-container">
+            <input 
+              type="text" 
+              class="search-input" 
+              placeholder="Search course..."
+              aria-label="Search courses"
+            />
+            <img class="search" src="https://c.animaapp.com/mjkvy6b7eE3alM/img/search.svg" />
+          </div>
+          
+          <div class="tabs" role="tablist">
+            <div class="tab-number" data-category="all" role="tab" aria-selected="true" tabindex="0">
+              <div class="inner">
+                <div class="text-wrapper-7">All</div>
+                <div class="text-wrapper-8 counter" data-category="all">17</div>
+              </div>
+            </div>
+            <div class="inner-wrapper" data-category="marketing" role="tab" tabindex="0">
+              <div class="inner">
+                <div class="text-wrapper-9">Marketing</div>
+                <div class="text-wrapper-10 counter" data-category="marketing">4</div>
+              </div>
+            </div>
+            <div class="inner-wrapper" data-category="management" role="tab" tabindex="0">
+              <div class="inner">
+                <div class="text-wrapper-9">Management</div>
+                <div class="text-wrapper-10 counter" data-category="management">3</div>
+              </div>
+            </div>
+            <div class="inner-wrapper" data-category="hr" role="tab" tabindex="0">
+              <div class="inner">
+                <div class="text-wrapper-11">HR & Recruting</div>
+                <div class="text-wrapper-10 counter" data-category="hr">5</div>
+              </div>
+            </div>
+            <div class="inner-wrapper" data-category="design" role="tab" tabindex="0">
+              <div class="inner">
+                <div class="text-wrapper-11">Design</div>
+                <div class="text-wrapper-10 counter" data-category="design">2</div>
+              </div>
+            </div>
+            <div class="inner-wrapper" data-category="development" role="tab" tabindex="0">
+              <div class="inner">
+                <div class="text-wrapper-11">Development</div>
+                <div class="text-wrapper-10 counter" data-category="development">3</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="courses-grid" id="courses-grid">
+        </div>
+        
+        <div class="load-more" id="load-more">
+          <img class="convert" src="https://c.animaapp.com/mjkvy6b7eE3alM/img/convert.svg" />
+          <div class="div">Load more</div>
+        </div>
+        
+        <div class="no-results" id="no-results" style="display: none;">
+          <p>No courses found. Try a different search or filter.</p>
+        </div>
+      </div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>

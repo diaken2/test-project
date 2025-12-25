@@ -1,0 +1,614 @@
+.test-task {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 320px;
+  display: flex;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+/* Базовые стили */
+.test-task .courses {
+  width: 100%;
+  max-width: 1920px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: clamp(2rem, 4.17vw, 5rem);
+}
+
+/* Фон */
+.test-task .background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: clamp(25rem, 59.4vw, 71.1875rem);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.test-task .shapes {
+  position: absolute;
+  width: clamp(2rem, 4.43vw, 5.3125rem);
+  height: auto;
+  aspect-ratio: 85 / 85;
+  bottom: 0;
+  right: clamp(1rem, 8.18vw, 10rem);
+}
+
+.test-task .dots {
+  position: absolute;
+  top: 0;
+  right: clamp(1rem, 6.09vw, 7.3125rem);
+  width: clamp(3rem, 6.09vw, 7.3125rem);
+  height: auto;
+  aspect-ratio: 117 / 176;
+}
+
+.test-task .img {
+  position: absolute;
+  top: clamp(20rem, 33.2vw, 39.8125rem);
+  left: clamp(1rem, 2.92vw, 3.5rem);
+  width: clamp(2.5rem, 4.32vw, 5.1875rem);
+  height: auto;
+  aspect-ratio: 83 / 44;
+}
+
+/* Заголовок */
+.test-task .page-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(0.25rem, 0.42vw, 0.5rem);
+  padding-top: clamp(2.5rem, 4.17vw, 5rem);
+  margin-bottom: clamp(2rem, 3.33vw, 4rem);
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.test-task .enjoy-your-studying {
+  width: fit-content;
+  font-family: var(--h-6-font-family);
+  font-weight: var(--h-6-font-weight);
+  color: var(--gray-900);
+  font-size: clamp(0.875rem, 0.83vw, 1rem);
+  letter-spacing: clamp(0.5px, 0.05vw, 1px);
+  line-height: 1.5;
+  white-space: nowrap;
+  font-style: var(--h-6-font-style);
+  text-align: center;
+}
+
+.test-task .text-wrapper {
+  width: fit-content;
+  font-family: var(--h-1-font-family);
+  font-weight: var(--h-1-font-weight);
+  color: var(--gray-900);
+  font-size: clamp(1.75rem, 2.4vw, 2.875rem);
+  letter-spacing: 0;
+  line-height: 1.3;
+  white-space: nowrap;
+  font-style: var(--h-1-font-style);
+  text-align: center;
+}
+
+/* Панель поиска и фильтров */
+.test-task .nav-search-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1rem, 2.08vw, 2.5rem);
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: calc(100% - clamp(2rem, 8vw, 4rem));
+  margin: 0 auto clamp(2rem, 4vw, 3.5rem);
+  padding: 0 clamp(1rem, 4vw, 2rem);
+  position: relative;
+  z-index: 3;
+}
+
+/* Поле поиска */
+.test-task .search-container {
+  position: relative;
+  width: 100%;
+  max-width: clamp(15rem, 16.41vw, 19.6875rem);
+  height: clamp(2.5rem, 2.29vw, 2.75rem);
+}
+
+.test-task .search-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  padding: 0 clamp(0.75rem, 0.83vw, 1rem);
+  font-family: var(--small-regular-font-family);
+  font-weight: var(--small-regular-font-weight);
+  color: var(--gray-900);
+  font-size: clamp(0.75rem, 0.73vw, 0.875rem);
+  line-height: var(--small-regular-line-height);
+  outline: none;
+}
+
+.test-task .search-input::placeholder {
+  color: var(--gray-600);
+}
+
+.test-task .input-default {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--white);
+  border-radius: clamp(0.25rem, 0.21vw, 0.25rem);
+  overflow: hidden;
+  border: 1px solid #d6dadd;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.test-task .search {
+  width: clamp(0.875rem, 0.83vw, 1rem);
+  height: clamp(0.875rem, 0.83vw, 1rem);
+  flex-shrink: 0;
+  margin-right: clamp(0.75rem, 0.83vw, 1rem);
+}
+
+/* Фильтры */
+.test-task .tabs {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 0.625vw, 0.75rem);
+  flex-wrap: wrap;
+  flex: 1;
+  min-width: 0;
+}
+
+.test-task .tab-number,
+.test-task .inner-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(0.5rem, 0.52vw, 0.625rem);
+  padding: clamp(0.5rem, 0.52vw, 0.625rem) clamp(0.875rem, 1.04vw, 1.25rem);
+  border-radius: clamp(0.25rem, 0.21vw, 0.25rem);
+  overflow: hidden;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.test-task .tab-number {
+  border-color: #ff3f3a;
+  background-color: rgba(255, 63, 58, 0.05);
+}
+
+.test-task .inner-wrapper {
+  border: 1px solid #e5e8ed;
+  background-color: var(--white);
+}
+
+.test-task .inner-wrapper:hover {
+  border-color: var(--primary);
+  background-color: rgba(255, 63, 58, 0.02);
+}
+
+.test-task .inner-wrapper:active {
+  border-color: var(--primary);
+  background-color: rgba(255, 63, 58, 0.05);
+}
+
+.test-task .inner {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(0.1875rem, 0.21vw, 0.25rem);
+  flex-shrink: 0;
+}
+
+/* Текст в фильтрах */
+.test-task .text-wrapper-7 {
+  width: fit-content;
+  font-family: "Lato", Helvetica;
+  font-weight: 700;
+  color: var(--primary);
+  font-size: clamp(0.875rem, 0.83vw, 1rem);
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 1.6;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.test-task .text-wrapper-8 {
+  width: fit-content;
+  font-family: var(--extraextrasmall-bold-font-family);
+  font-weight: var(--extraextrasmall-bold-font-weight);
+  color: var(--primary);
+  font-size: clamp(0.5625rem, 0.52vw, 0.625rem);
+  text-align: center;
+  letter-spacing: var(--extraextrasmall-bold-letter-spacing);
+  line-height: var(--extraextrasmall-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--extraextrasmall-bold-font-style);
+  margin: 0;
+}
+
+.test-task .text-wrapper-9 {
+  font-weight: 700;
+  color: var(--gray-600);
+  font-size: clamp(0.875rem, 0.83vw, 1rem);
+  text-align: center;
+  line-height: 1.6;
+  width: fit-content;
+  font-family: "Lato", Helvetica;
+  letter-spacing: 0;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.test-task .text-wrapper-10 {
+  width: fit-content;
+  font-family: var(--extraextrasmall-bold-font-family);
+  font-weight: var(--extraextrasmall-bold-font-weight);
+  color: var(--gray-600);
+  font-size: clamp(0.5625rem, 0.52vw, 0.625rem);
+  text-align: center;
+  letter-spacing: var(--extraextrasmall-bold-letter-spacing);
+  line-height: var(--extraextrasmall-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--extraextrasmall-bold-font-style);
+  margin: 0;
+}
+
+.test-task .text-wrapper-11 {
+  font-weight: var(--base-bold-font-weight);
+  color: var(--gray-600);
+  font-size: clamp(0.875rem, 0.83vw, 1rem);
+  text-align: center;
+  line-height: var(--base-bold-line-height);
+  width: fit-content;
+  font-family: var(--base-bold-font-family);
+  letter-spacing: var(--base-bold-letter-spacing);
+  white-space: nowrap;
+  font-style: var(--base-bold-font-style);
+  margin: 0;
+}
+
+/* Сетка курсов */
+.test-task .courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: clamp(1.5rem, 3.125vw, 3.75rem) clamp(1rem, 1.56vw, 1.875rem);
+  width: 100%;
+  max-width: calc(100% - clamp(2rem, 8vw, 4rem));
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 2rem);
+  position: relative;
+  z-index: 3;
+}
+
+/* Карточки курсов */
+.test-task .card-vertical {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 1.25vw, 1.5rem);
+  background-color: var(--white);
+  border-radius: clamp(0.25rem, 0.21vw, 0.25rem);
+  border: 1px solid #e5e8ed;
+  box-shadow: var(--shadow-small);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.test-task .card-vertical:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-regular);
+  border-color: var(--primary);
+}
+
+.test-task .image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 390 / 240;
+  border-radius: clamp(0.25rem, 0.21vw, 0.25rem) clamp(0.25rem, 0.21vw, 0.25rem) 0 0;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.test-task .card-vertical:hover .image {
+  transform: scale(1.05);
+}
+
+.test-task .card-content {
+  display: flex;
+  padding: 0 clamp(1rem, 1.25vw, 1.5rem) clamp(1rem, 1.25vw, 1.5rem);
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(0.75rem, 1.04vw, 1.25rem);
+  height: auto;
+}
+
+/* Бейджи категорий */
+.test-task .badge,
+.test-task .badge-2,
+.test-task .badge-3,
+.test-task .HR-recruting-wrapper,
+.test-task .div-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(0.5rem, 0.52vw, 0.625rem);
+  padding: clamp(0.0625rem, 0.05vw, 0.0625rem) clamp(0.5rem, 0.42vw, 0.5rem);
+  flex-shrink: 0;
+  border-radius: clamp(0.25rem, 0.21vw, 0.25rem);
+  overflow: hidden;
+}
+
+.test-task .badge {
+  background-color: #f52f6e;
+}
+
+.test-task .badge-2 {
+  background-color: var(--info);
+}
+
+.test-task .badge-3 {
+  background-color: var(--success);
+}
+
+.test-task .HR-recruting-wrapper {
+  background-color: var(--warning);
+}
+
+.test-task .div-wrapper {
+  background-color: #7772f1;
+}
+
+.test-task .text-wrapper-2 {
+  width: fit-content;
+  font-family: "Lato", Helvetica;
+  font-weight: 400;
+  color: var(--white);
+  font-size: clamp(0.75rem, 0.73vw, 0.875rem);
+  letter-spacing: 0;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+/* Заголовок курса */
+.test-task .text-wrapper-3 {
+  width: 100%;
+  font-family: var(--lead-bold-font-family);
+  font-weight: var(--lead-bold-font-weight);
+  color: var(--gray-900);
+  font-size: clamp(1rem, 1.04vw, 1.25rem);
+  letter-spacing: var(--lead-bold-letter-spacing);
+  line-height: var(--lead-bold-line-height);
+  font-style: var(--lead-bold-font-style);
+  overflow-wrap: break-word;
+  margin: 0;
+  min-height: clamp(2.5rem, 3.125vw, 3.75rem);
+}
+
+/* Информация о курсе */
+.test-task .info {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.375rem, 0.42vw, 0.5rem);
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.test-task .text-wrapper-4 {
+  width: fit-content;
+  font-family: var(--large-bold-font-family);
+  font-weight: var(--large-bold-font-weight);
+  color: var(--danger);
+  font-size: clamp(1rem, 0.94vw, 1.125rem);
+  letter-spacing: var(--large-bold-letter-spacing);
+  line-height: var(--large-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--large-bold-font-style);
+}
+
+.test-task .divider {
+  width: 1px;
+  height: clamp(0.875rem, 0.83vw, 1rem);
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.test-task .text-wrapper-5 {
+  width: fit-content;
+  font-family: var(--large-regular-font-family);
+  font-weight: var(--large-regular-font-weight);
+  color: var(--gray-700);
+  font-size: clamp(0.875rem, 0.94vw, 1.125rem);
+  letter-spacing: var(--large-regular-letter-spacing);
+  line-height: var(--large-regular-line-height);
+  white-space: nowrap;
+  font-style: var(--large-regular-font-style);
+}
+
+/* Кнопка Load More */
+.test-task .load-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.75rem, 0.83vw, 1rem);
+  margin-top: clamp(2rem, 4.17vw, 5rem);
+  cursor: pointer;
+  width: 100%;
+  padding: clamp(0.75rem, 1.04vw, 1.25rem);
+  background: transparent;
+  border: none;
+  position: relative;
+  z-index: 3;
+  transition: all 0.3s ease;
+}
+
+.test-task .load-more:hover {
+  opacity: 0.8;
+}
+
+.test-task .load-more:active {
+  transform: scale(0.98);
+}
+
+.test-task .convert {
+  width: clamp(1.25rem, 1.25vw, 1.5rem);
+  height: clamp(1.25rem, 1.25vw, 1.5rem);
+  flex-shrink: 0;
+}
+
+.test-task .div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  font-family: var(--base-bold-font-family);
+  font-weight: var(--base-bold-font-weight);
+  color: var(--gray-800);
+  font-size: clamp(0.875rem, 0.83vw, 1rem);
+  letter-spacing: var(--base-bold-letter-spacing);
+  line-height: var(--base-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--base-bold-font-style);
+}
+
+/* Сообщение "Нет результатов" */
+.test-task .no-results {
+  text-align: center;
+  padding: clamp(3rem, 6.25vw, 7.5rem);
+  color: var(--gray-600);
+  font-family: var(--lead-bold-font-family);
+  font-size: clamp(1.125rem, 1.25vw, 1.5rem);
+  position: relative;
+  z-index: 3;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .test-task .courses-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    gap: clamp(1.25rem, 2.08vw, 2.5rem) clamp(0.875rem, 1.04vw, 1.25rem);
+  }
+  
+  .test-task .nav-search-wrapper {
+    flex-direction: column;
+    align-items: stretch;
+    gap: clamp(1.5rem, 2.08vw, 2.5rem);
+  }
+  
+  .test-task .search-container {
+    max-width: 100%;
+  }
+  
+  .test-task .tabs {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .test-task .courses {
+    padding-bottom: clamp(2rem, 4.17vw, 3rem);
+  }
+  
+  .test-task .page-title {
+    margin-bottom: clamp(1.5rem, 2.5vw, 3rem);
+    padding-top: clamp(2rem, 3.33vw, 4rem);
+  }
+  
+  .test-task .enjoy-your-studying,
+  .test-task .text-wrapper {
+    white-space: normal;
+    text-align: center;
+  }
+  
+  .test-task .text-wrapper {
+    font-size: clamp(1.5rem, 3.125vw, 2rem);
+  }
+  
+  .test-task .courses-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: clamp(1rem, 1.56vw, 1.875rem);
+    max-width: calc(100% - clamp(1.5rem, 4vw, 3rem));
+  }
+  
+  .test-task .nav-search-wrapper {
+    margin-bottom: clamp(1.5rem, 2.5vw, 3rem);
+    max-width: calc(100% - clamp(1.5rem, 4vw, 3rem));
+  }
+  
+  .test-task .tabs {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .test-task .tab-number,
+  .test-task .inner-wrapper {
+    flex-shrink: 0;
+  }
+  
+  .test-task .load-more {
+    margin-top: clamp(1.5rem, 3.125vw, 3.75rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .test-task .courses-grid {
+    grid-template-columns: 1fr;
+    max-width: calc(100% - clamp(1rem, 3vw, 2rem));
+  }
+  
+  .test-task .page-title {
+    margin-bottom: clamp(1rem, 2.08vw, 2.5rem);
+  }
+  
+  .test-task .text-wrapper {
+    font-size: clamp(1.25rem, 4.17vw, 1.75rem);
+  }
+  
+  .test-task .text-wrapper-3 {
+    font-size: clamp(0.875rem, 3.125vw, 1rem);
+    min-height: auto;
+  }
+  
+  .test-task .nav-search-wrapper {
+    gap: clamp(1rem, 2.08vw, 1.5rem);
+  }
+  
+  .test-task .tabs {
+    justify-content: flex-start;
+  }
+  
+  .test-task .load-more {
+    padding: clamp(0.5rem, 1.04vw, 0.75rem);
+  }
+}
+
+@media (max-width: 320px) {
+  .test-task .courses {
+    padding-bottom: clamp(1.5rem, 3.125vw, 2rem);
+  }
+  
+  .test-task .page-title {
+    padding: 0 clamp(0.5rem, 1.56vw, 1rem);
+    margin-bottom: clamp(0.75rem, 1.56vw, 1rem);
+  }
+  
+  .test-task .nav-search-wrapper {
+    padding: 0 clamp(0.5rem, 1.56vw, 1rem);
+  }
+  
+  .test-task .courses-grid {
+    padding: 0 clamp(0.5rem, 1.56vw, 1rem);
+    gap: clamp(0.75rem, 1.56vw, 1rem);
+  }
+}
